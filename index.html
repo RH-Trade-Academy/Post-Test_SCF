@@ -2,11 +2,9 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Post-Test SCF | RH Trade Academy</title>
-<meta name="description" content="Post-Test Kursus Supply Chain Financing (SCF) — 10 soal pilihan ganda, 25 menit.">
-<link rel="icon" type="image/jpeg" href="https://github.com/RH-Trade-Academy/LOGO-RH-Trade-Academy/blob/main/logo%20RH%20Trade%20Academy.jpeg?raw=true">
-<link rel="apple-touch-icon" href="https://github.com/RH-Trade-Academy/LOGO-RH-Trade-Academy/blob/main/logo%20RH%20Trade%20Academy.jpeg?raw=true">
+<meta name="description" content="Post-Test Kursus Supply Chain Financing (SCF) — 10 soal pilihan ganda (7 aplikasi, 3 studi kasus), 25 menit.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
@@ -16,9 +14,10 @@
   --bg:#FFFFFF; --card:#fff; --ink:#222222; --muted:#5F5F5F; --line:#E3E3E3;
   --ok:#157F4B; --ok-bg:#E7F5EE; --bad:#B42318; --bad-bg:#FDECEA; --flag:#E8A317;
   --r:14px; --shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.07);
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(84px + env(safe-area-inset-top,0px))}
 body{margin:0;font-family:"Bai Jamjuree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
 .wrap{width:min(1120px,100% - 32px);margin-inline:auto}
@@ -27,10 +26,9 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;line-h
 .anchor{display:block;position:relative;top:-90px;visibility:hidden}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
-.logo{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:var(--navy);color:var(--gold);font-weight:800;letter-spacing:.5px}
 .logo-img{height:46px;width:auto;max-width:140px;object-fit:contain;display:block}
 .brand-t{display:flex;flex-direction:column;line-height:1.15}
 .brand-t strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;font-weight:700} .brand-t small{color:var(--muted);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
@@ -94,11 +92,11 @@ input:focus{border-color:var(--blue);background:#fff;outline:none}
 .q-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:10px;flex-wrap:wrap}
 .flag{font:inherit;font-size:.82rem;font-weight:600;background:none;border:1.5px solid var(--line);border-radius:99px;padding:.35rem .8rem;cursor:pointer;color:var(--muted)}
 .flag[aria-pressed=true]{background:#FFF6E0;border-color:var(--flag);color:#8A5A00}
+.case{background:#F5F5F5;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 12px 12px 0;padding:14px 18px;margin-bottom:18px;font-size:.94rem}
+.case b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.1rem;margin-bottom:4px}
+.case p{margin:0}
 .q-text{font-size:1.28rem;font-weight:700;margin-bottom:22px}
 .opts{display:grid;gap:12px}
-.case{background:#F5F5F5;border-left:4px solid var(--gold);padding:14px 16px;border-radius:0 10px 10px 0;font-size:.95rem;margin:0 0 18px}
-.case strong{display:block;margin-bottom:4px}
-.rev .case{margin:14px 0 0}
 .opt{display:flex;gap:14px;align-items:flex-start;border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer;background:#fff;transition:border-color .15s,background .15s,transform .15s}
 .opt:hover{border-color:var(--blue);background:#F7F7F7}
 .opt input{position:absolute;opacity:0;pointer-events:none}
@@ -185,7 +183,7 @@ kbd{background:#EEEEEE;border:1px solid var(--line);border-bottom-width:2px;bord
 <header class="nav" id="top">
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="RH Trade Academy">
-      <img class="logo-img" src="https://github.com/RH-Trade-Academy/LOGO-RH-Trade-Academy/blob/main/logo%20RH%20Trade%20Academy.jpeg?raw=true" alt="Logo RH Trade Academy" height="46">
+      <img class="logo-img" src="https://github.com/RH-Trade-Academy/LOGO-RH-Trade-Academy/blob/main/logo%20RH%20Trade%20Academy.jpeg?raw=true" alt="Logo RH Trade Academy" height="46" onerror="this.style.display='none'">
       <span class="brand-t"><strong>RH Trade Academy</strong><small>For A Better Indonesia</small></span>
     </a>
     <nav class="nav-links no-print">
@@ -202,11 +200,11 @@ kbd{background:#EEEEEE;border:1px solid var(--line);border-bottom-width:2px;bord
       <div class="hero-copy">
         <span class="chip">Post-Test Kursus SCF</span>
         <h1>Supply Chain Financing <em>Training Course</em></h1>
-        <p class="lead">Ukur pemahaman Anda setelah mengikuti kursus. Terdiri dari 7 soal aplikasi dan 3 studi kasus.</p>
+        <p class="lead">Ukur pemahaman Anda setelah kursus selesai. Soal terdiri dari 7 soal aplikasi dan 3 studi kasus berdasarkan kerangka kursus.</p>
         <div class="stats">
           <div><b>10</b><span>Soal pilihan ganda</span></div>
           <div><b>25</b><span>Menit pengerjaan</span></div>
-          <div><b>10</b><span>Modul kursus</span></div>
+          <div><b>3</b><span>Studi kasus</span></div>
         </div>
       </div>
 
@@ -233,8 +231,8 @@ kbd{background:#EEEEEE;border:1px solid var(--line);border-bottom-width:2px;bord
   <section class="wrap section" id="petunjuk">
     <h2 class="sec-title">Petunjuk Pengerjaan</h2>
     <div class="grid3">
-      <article class="card tip"><span class="ico">1</span><h3>Satu jawaban terbaik</h3><p>Beberapa pilihan sengaja dibuat hampir benar. Pilih yang paling lengkap dan tepat menurut kerangka kursus. Anda dapat mengubah jawaban sebelum waktu habis.</p></article>
-      <article class="card tip"><span class="ico">2</span><h3>Soal hitungan</h3><p>Untuk soal hitungan, gunakan basis 360 hari.</p></article>
+      <article class="card tip"><span class="ico">1</span><h3>Satu jawaban terbaik</h3><p>Pilih satu jawaban yang paling tepat untuk setiap soal. Anda dapat mengubah jawaban sebelum waktu habis.</p></article>
+      <article class="card tip"><span class="ico">2</span><h3>Pilihan hampir benar</h3><p>Beberapa pilihan sengaja dibuat hampir benar. Pilih yang paling lengkap dan tepat menurut kerangka kursus. Untuk soal hitungan, gunakan basis 360 hari.</p></article>
       <article class="card tip"><span class="ico">3</span><h3>Waktu 25 menit</h3><p>Pengatur waktu berjalan otomatis. Saat habis, jawaban dikirim sendiri. Jawaban tersimpan bila halaman dimuat ulang.</p></article>
     </div>
   </section>
@@ -257,7 +255,7 @@ kbd{background:#EEEEEE;border:1px solid var(--line);border-bottom-width:2px;bord
       <div class="q-nav">
         <button class="btn btn-ghost" id="prevBtn" type="button">← Sebelumnya</button>
         <button class="btn btn-navy" id="nextBtn" type="button">Berikutnya →</button>
-        <button class="btn btn-gold" id="finishBtn" type="button" hidden>Selesai & Kirim</button>
+        <button class="btn btn-gold" id="finishBtn" type="button" hidden>Selesai &amp; Kirim</button>
       </div>
       <p class="hint muted no-touch">Pintasan: tombol <kbd>A</kbd>–<kbd>D</kbd> memilih jawaban, <kbd>←</kbd> <kbd>→</kbd> berpindah soal.</p>
     </section>
@@ -318,162 +316,53 @@ kbd{background:#EEEEEE;border:1px solid var(--line);border-bottom-width:2px;bord
 </div>
 
 <script>
-// Pengaturan platform — ubah sesuai kebutuhan
 window.CONFIG = {
   BRAND: "RH Trade Academy",
   TAGLINE: "For A Better Indonesia",
   COURSE: "Supply Chain Financing Training Course",
   DURATION_MINUTES: 25,
-  SHOW_ANSWERS: true,      // tampilkan kunci jawaban + penjelasan setelah selesai
-  // Opsional: URL Google Apps Script Web App untuk menerima hasil peserta (lihat README).
-  // Kosongkan ("") bila tidak dipakai.
-  SUBMIT_URL: "https://script.google.com/macros/s/AKfycbxy1T7Kd0dV_ifllU5xQWCzpjFGV-xyAiMEsku4Uf9a8BvuRnapG4syCwaTLrVzL0If0w/exec"
+  SHOW_ANSWERS: true,
+  SUBMIT_URL: "https://script.google.com/macros/s/AKfycbw8l2MHkiIPHFb2-kQGATOhXUynwzRGIMt0_N8UIw_rW_Z4i_WWNGtjN_X2IM0OMORLhA/exec"
 };
 </script>
 <script>
-// Bank soal Post-Test Kursus Supply Chain Financing (SCF)
-// answer = indeks opsi yang benar (0=a, 1=b, 2=c, 3=d)
-window.QUESTIONS = [
-  {
-    "module": "1, 5, 6",
-    "case": null,
-    "q": "Seorang RM menyatakan: \"Karena tekniknya receivables discounting, program ini pasti seller-led.\" Pernyataan mana yang paling tepat?",
-    "options": [
-      "Benar. Receivables-based selalu seller-led karena yang mencairkan piutang adalah penjual.",
-      "Salah. Buyer-led atau seller-led ditentukan oleh posisi anchor di rantai pasok fisik (sebagai pembeli atau penjual). Receivables discounting hanyalah teknik yang bisa dipakai di kedua model.",
-      "Benar, asalkan anchor ikut menandatangani perjanjian SCF.",
-      "Salah. Receivables discounting hanya dapat dipakai dalam SCF buyer-led."
-    ],
-    "answer": 1,
-    "explanation": "Model ditentukan oleh posisi anchor (pembeli atau penjual), bukan oleh instrumennya. Pilihan d menjebak: receivables discounting memang paling banyak dipakai di buyer-led, tetapi tidak hanya di sana."
-  },
-  {
-    "module": "2",
-    "case": null,
-    "q": "Sebuah supplier memiliki DIO 40 hari, DSO 60 hari, dan DPO 30 hari. Anchor (pembeli) memperpanjang term pembayaran dari 60 menjadi 90 hari, bersamaan dengan peluncuran program buyer-led. Supplier selalu mendiskontokan invoice yang sudah disetujui anchor pada hari ke-10, tanpa recourse, sehingga piutangnya dihentikan pengakuannya. DIO dan DPO tidak berubah. Berapa CCC supplier setelah program berjalan?",
-    "options": [
-      "100 hari",
-      "70 hari",
-      "20 hari",
-      "60 hari"
-    ],
-    "answer": 2,
-    "explanation": "Sebelum program: 40 + 60 − 30 = 70 hari. Sesudahnya, kas diterima hari ke-10, sehingga DSO efektif 10: 40 + 10 − 30 = 20 hari. Pilihan a terjadi bila term diperpanjang tanpa didiskontokan."
-  },
-  {
-    "module": "7, 10",
-    "case": null,
-    "q": "Dalam SCF buyer-led, bank menetapkan harga diskonto supplier UKM berdasarkan risiko anchor, bukan risiko supplier. Syarat mana yang paling menentukan agar harga berbasis risiko anchor itu sah?",
-    "options": [
-      "Supplier memberikan agunan tambahan kepada bank.",
-      "Tenor pembiayaan tidak lebih dari 90 hari.",
-      "Supplier sudah menjadi pemasok anchor lebih dari dua tahun.",
-      "Anchor menyetujui invoice dan berkomitmen membayar penuh nilai invoice yang disetujui ke rekening bank pada jatuh tempo, tanpa memotongnya dengan klaim atau retur."
-    ],
-    "answer": 3,
-    "explanation": "Harga berbasis risiko anchor hanya sah bila anchor terikat membayar penuh invoice yang disetujui. Tanpa itu, risikonya kembali ke supplier."
-  },
-  {
-    "module": "7, 8",
-    "case": null,
-    "q": "Dalam program seller-led, bank mensyaratkan asuransi kredit atas setiap distributor. Fasilitas seorang distributor sebesar Rp2 miliar macet, dan klaimnya memenuhi syarat polis yang tunduk pada POJK 20/2023. Berapa porsi kerugian paling besar yang dapat ditanggung asuradur?",
-    "options": [
-      "Rp1,5 miliar (75%); sisanya 25% tetap menjadi risiko bank.",
-      "Rp2 miliar (100%), karena premi sudah dibayar penuh.",
-      "Rp1 miliar (50%), dibagi rata antara bank dan asuradur.",
-      "Rp500 juta (25%); sisanya 75% menjadi risiko bank."
-    ],
-    "answer": 0,
-    "explanation": "POJK 20/2023 (berlaku 13 Desember 2024) mengatur co-sharing: asuradur paling besar 75%, kreditur menanggung 25%. 75% × Rp2 miliar = Rp1,5 miliar."
-  },
-  {
-    "module": "9",
-    "case": null,
-    "q": "Dalam program buyer-led, supplier mendiskontokan invoice ke bank tanpa recourse. Term pembayaran anchor tetap 60 hari, dan anchor membayar ke bank pada jatuh tempo. Bagaimana kewajiban tersebut disajikan dalam laporan keuangan anchor?",
-    "options": [
-      "Direklasifikasi menjadi pinjaman bank jangka pendek, karena yang ditagih sekarang adalah bank.",
-      "Dihentikan pengakuannya, karena supplier sudah menerima pembayaran dari bank.",
-      "Tetap utang usaha, disertai pengungkapan pengaturan pembiayaan pemasok (supplier finance arrangements) sesuai amendemen PSAK 207 dan PSAK 107.",
-      "Tetap utang usaha tanpa pengungkapan tambahan apa pun, karena kewajibannya tidak berubah."
-    ],
-    "answer": 2,
-    "explanation": "Kewajiban anchor tetap utang usaha, karena bank hanya menggantikan supplier sebagai kreditur. Amendemen PSAK 207 dan PSAK 107 mewajibkan pengungkapan pengaturan pembiayaan pemasok. Pilihan d menjebak karena lupa kewajiban pengungkapan ini."
-  },
-  {
-    "module": "8, 10",
-    "case": null,
-    "q": "Bank membeli tagihan supplier atas anchor melalui cessie dengan akta di bawah tangan. Menurut Pasal 613 KUH Perdata, kapan pengalihan tagihan itu berakibat terhadap anchor sebagai pihak yang berutang?",
-    "options": [
-      "Sejak akta cessie ditandatangani supplier dan bank.",
-      "Setelah tagihan didaftarkan sebagai jaminan fidusia.",
-      "Setelah akta cessie dibuat ulang di hadapan notaris.",
-      "Setelah pengalihan diberitahukan kepada anchor, atau disetujui atau diakui secara tertulis oleh anchor."
-    ],
-    "answer": 3,
-    "explanation": "Pasal 613 KUH Perdata: penyerahan piutang atas nama dibuat dengan akta otentik atau di bawah tangan, dan baru berakibat bagi debitur setelah diberitahukan kepadanya atau disetujui atau diakuinya secara tertulis."
-  },
-  {
-    "module": "6",
-    "case": null,
-    "q": "Mana di antara skema berikut yang BUKAN SCF menurut kerangka kursus?",
-    "options": [
-      "Floorplan financing kepada dealer mobil tanpa perjanjian apa pun antara bank dan APM (anchor).",
-      "Dealer financing dengan perjanjian bank–anchor yang memuat kewajiban stop-supply dan buy-back persediaan.",
-      "Pembiayaan distributor yang dananya dibayarkan langsung ke anchor, dengan anchor berbagi data penjualan distributor kepada bank.",
-      "Invoice discounting oleh supplier atas invoice yang sudah disetujui anchor dalam program bank."
-    ],
-    "answer": 0,
-    "explanation": "Tanpa perjanjian dengan anchor, tidak ada ekosistem anchor-centric. Skema itu hanya pinjaman bilateral ke dealer."
-  },
-  {
-    "module": "10",
-    "case": {
-      "title": "Studi Kasus A: Retur setelah pencairan",
-      "text": "PT Sumber Pangan, produsen FMCG dengan rating idA+, menjalankan program SCF buyer-led bersama Bank Nusa. CV Kemasan Jaya mengirim kemasan senilai Rp500 juta dengan term 90 hari. Anchor menyetujui invoice pada H+10, dan supplier langsung mendiskontokannya pada hari itu dengan tarif 6% p.a. Dua minggu kemudian, anchor menemukan cacat produksi dan meretur barang senilai Rp80 juta. Pada jatuh tempo, anchor hanya membayar Rp420 juta ke bank karena memotong nilai retur. Perjanjian bank–anchor tidak mengatur penanganan retur."
-    },
-    "q": "Apa akar masalahnya, dan apa mitigasi yang paling tepat?",
-    "options": [
-      "Risiko kredit anchor memburuk. Bank perlu menaikkan pricing dan menurunkan limit anchor.",
-      "Ada indikasi invoice fiktif. Bank perlu mewajibkan pemeriksaan fisik barang sebelum setiap pencairan.",
-      "Retur dan klaim yang dipotong anchor adalah risiko tersembunyi yang belum diatur. Perjanjian bank–anchor perlu memuat klausul bahwa invoice yang sudah disetujui wajib dibayar penuh ke bank, sedangkan retur atau klaim diselesaikan anchor langsung dengan supplier atau dipotong dari invoice berikutnya yang belum didanai.",
-      "Ini risiko likuiditas bank. Tenor pembiayaan perlu diperpendek menjadi 30 hari."
-    ],
-    "answer": 2,
-    "explanation": "Retur dan klaim adalah risiko tersembunyi bagi bank. Solusinya ada di klausul perjanjian bank–anchor, bukan di pricing atau tenor. Rating anchor tidak berubah, jadi pilihan a salah sasaran."
-  },
-  {
-    "module": "6, 7",
-    "case": {
-      "title": "Studi Kasus B: Dorongan stok ke dealer",
-      "text": "PT Motor Nusantara, anchor sebagai penjual, menjalankan dealer financing bersama Bank Nusa. Bank membayar anchor pada H0, dan dealer melunasi ke bank pada H+60. Menjelang akhir tahun, anchor mendorong stok untuk mengejar target penjualan. Data triwulan terakhir menunjukkan DOI rata-rata dealer naik dari 45 menjadi 95 hari, penjualan ritel dealer turun 20%, dan dua dealer mulai terlambat membayar 15 hari."
-    },
-    "q": "Tindakan mana yang paling tepat bagi bank?",
-    "options": [
-      "Menambah limit dealer agar stok terserap dan dealer tidak gagal bayar.",
-      "Menurunkan pricing dealer agar beban bunganya berkurang.",
-      "Menagih seluruh outstanding dealer kepada anchor, karena anchor otomatis menjadi obligor dalam seller-led.",
-      "Memakai data anchor untuk memantau DOI dan aging dealer, mengaktifkan klausul stop-supply bagi dealer yang menunggak atau melewati batas DOI, dan meminta buy-back persediaan oleh anchor bila diperlukan."
-    ],
-    "answer": 3,
-    "explanation": "Anchor dibayar di H0, sehingga kehilangan rem untuk mendorong stok, dan DOI dealer naik. Mitigasinya: data anchor, stop-supply, dan buy-back. Pilihan c salah karena anchor bukan obligor. Pilihan a justru menambah eksposur."
-  },
-  {
-    "module": "5, 7",
-    "case": {
-      "title": "Studi Kasus C: Ekonomi supplier saat term diperpanjang",
-      "text": "CV Kemasan Jaya, supplier UKM, sebelumnya menerima term 60 hari dari anchor dan menutup kebutuhan kasnya dengan KMK berbunga 13% p.a. selama 60 hari penuh. Anchor lalu meluncurkan program buyer-led dan memperpanjang term menjadi 90 hari. Supplier mendiskontokan setiap invoice yang disetujui pada hari ke-10 dengan tarif 6% p.a. Nilai invoice Rp1 miliar. Gunakan basis 360 hari."
-    },
-    "q": "Bagaimana perbandingan biaya pembiayaan supplier per invoice?",
-    "options": [
-      "Supplier rugi sekitar Rp8,3 juta per invoice, karena term menjadi 30 hari lebih panjang.",
-      "Supplier hemat sekitar Rp8,3 juta per invoice: biaya KMK Rp21,7 juta dibanding biaya diskonto Rp13,3 juta.",
-      "Biayanya sama, karena tenor naik 50% sementara tingkat bunga turun sekitar 50%.",
-      "Supplier hemat Rp21,7 juta per invoice, karena tidak lagi memakai KMK."
-    ],
-    "answer": 1,
-    "explanation": "KMK: Rp1 miliar × 13% × 60/360 = Rp21.666.667. Diskonto: Rp1 miliar × 6% × 80/360 = Rp13.333.333. Selisihnya Rp8.333.333. Term yang lebih panjang tidak otomatis merugikan supplier."
-  }
-];
+window.QUESTIONS = (function () {
+  var CA = { title: "Studi Kasus A: Retur setelah pencairan", text: "PT Sumber Pangan, produsen FMCG dengan rating idA+, menjalankan program SCF buyer-led bersama Bank Nusa. CV Kemasan Jaya mengirim kemasan senilai Rp500 juta dengan term 90 hari. Anchor menyetujui invoice pada H+10, dan supplier langsung mendiskontokannya pada hari itu dengan tarif 6% p.a. Dua minggu kemudian, anchor menemukan cacat produksi dan meretur barang senilai Rp80 juta. Pada jatuh tempo, anchor hanya membayar Rp420 juta ke bank karena memotong nilai retur. Perjanjian bank–anchor tidak mengatur penanganan retur." };
+  var CB = { title: "Studi Kasus B: Dorongan stok ke dealer", text: "PT Motor Nusantara, anchor sebagai penjual, menjalankan dealer financing bersama Bank Nusa. Bank membayar anchor pada H0, dan dealer melunasi ke bank pada H+60. Menjelang akhir tahun, anchor mendorong stok untuk mengejar target penjualan. Data triwulan terakhir menunjukkan DOI rata-rata dealer naik dari 45 menjadi 95 hari, penjualan ritel dealer turun 20%, dan dua dealer mulai terlambat membayar 15 hari." };
+  var CC = { title: "Studi Kasus C: Ekonomi supplier saat term diperpanjang", text: "CV Kemasan Jaya, supplier UKM, sebelumnya menerima term 60 hari dari anchor dan menutup kebutuhan kasnya dengan KMK berbunga 13% p.a. selama 60 hari penuh. Anchor lalu meluncurkan program buyer-led dan memperpanjang term menjadi 90 hari. Supplier mendiskontokan setiap invoice yang disetujui pada hari ke-10 dengan tarif 6% p.a. Nilai invoice Rp1 miliar. Gunakan basis 360 hari." };
+  return [
+  { module: "1, 5, 6", q: "Seorang RM menyatakan: “Karena tekniknya receivables discounting, program ini pasti seller-led.” Pernyataan mana yang paling tepat?",
+    options: ["Benar. Receivables-based selalu seller-led karena yang mencairkan piutang adalah penjual.", "Salah. Buyer-led atau seller-led ditentukan oleh posisi anchor di rantai pasok fisik (sebagai pembeli atau penjual). Receivables discounting hanyalah teknik yang bisa dipakai di kedua model.", "Benar, asalkan anchor ikut menandatangani perjanjian SCF.", "Salah. Receivables discounting hanya dapat dipakai dalam SCF buyer-led."],
+    answer: 1, explanation: "Model ditentukan oleh posisi anchor (pembeli atau penjual), bukan oleh instrumennya. Pilihan d menjebak: receivables discounting memang paling banyak dipakai di buyer-led, tetapi tidak hanya di sana." },
+  { module: 2, q: "Sebuah supplier memiliki DIO 40 hari, DSO 60 hari, dan DPO 30 hari. Anchor (pembeli) memperpanjang term pembayaran dari 60 menjadi 90 hari, bersamaan dengan peluncuran program buyer-led. Supplier selalu mendiskontokan invoice yang sudah disetujui anchor pada hari ke-10, tanpa recourse, sehingga piutangnya dihentikan pengakuannya. DIO dan DPO tidak berubah. Berapa CCC supplier setelah program berjalan?",
+    options: ["100 hari", "70 hari", "20 hari", "60 hari"],
+    answer: 2, explanation: "Sebelum program: 40 + 60 − 30 = 70 hari. Sesudahnya, kas diterima hari ke-10, sehingga DSO efektif 10: 40 + 10 − 30 = 20 hari. Pilihan a terjadi bila term diperpanjang tanpa didiskontokan." },
+  { module: "7, 10", q: "Dalam SCF buyer-led, bank menetapkan harga diskonto supplier UKM berdasarkan risiko anchor, bukan risiko supplier. Syarat mana yang paling menentukan agar harga berbasis risiko anchor itu sah?",
+    options: ["Supplier memberikan agunan tambahan kepada bank.", "Tenor pembiayaan tidak lebih dari 90 hari.", "Supplier sudah menjadi pemasok anchor lebih dari dua tahun.", "Anchor menyetujui invoice dan berkomitmen membayar penuh nilai invoice yang disetujui ke rekening bank pada jatuh tempo, tanpa memotongnya dengan klaim atau retur."],
+    answer: 3, explanation: "Harga berbasis risiko anchor hanya sah bila anchor terikat membayar penuh invoice yang disetujui. Tanpa itu, risikonya kembali ke supplier." },
+  { module: "7, 8", q: "Dalam program seller-led, bank mensyaratkan asuransi kredit atas setiap distributor. Fasilitas seorang distributor sebesar Rp2 miliar macet, dan klaimnya memenuhi syarat polis yang tunduk pada POJK 20/2023. Berapa porsi kerugian paling besar yang dapat ditanggung asuradur?",
+    options: ["Rp1,5 miliar (75%); sisanya 25% tetap menjadi risiko bank.", "Rp2 miliar (100%), karena premi sudah dibayar penuh.", "Rp1 miliar (50%), dibagi rata antara bank dan asuradur.", "Rp500 juta (25%); sisanya 75% menjadi risiko bank."],
+    answer: 0, explanation: "POJK 20/2023 (berlaku 13 Desember 2024) mengatur co-sharing: asuradur paling besar 75%, kreditur menanggung 25%. 75% × Rp2 miliar = Rp1,5 miliar." },
+  { module: 9, q: "Dalam program buyer-led, supplier mendiskontokan invoice ke bank tanpa recourse. Term pembayaran anchor tetap 60 hari, dan anchor membayar ke bank pada jatuh tempo. Bagaimana kewajiban tersebut disajikan dalam laporan keuangan anchor?",
+    options: ["Direklasifikasi menjadi pinjaman bank jangka pendek, karena yang ditagih sekarang adalah bank.", "Dihentikan pengakuannya, karena supplier sudah menerima pembayaran dari bank.", "Tetap utang usaha, disertai pengungkapan pengaturan pembiayaan pemasok (supplier finance arrangements) sesuai amendemen PSAK 207 dan PSAK 107.", "Tetap utang usaha tanpa pengungkapan tambahan apa pun, karena kewajibannya tidak berubah."],
+    answer: 2, explanation: "Kewajiban anchor tetap utang usaha, karena bank hanya menggantikan supplier sebagai kreditur. Amendemen PSAK 207 dan PSAK 107 mewajibkan pengungkapan pengaturan pembiayaan pemasok. Pilihan d menjebak karena lupa kewajiban pengungkapan ini." },
+  { module: "8, 10", q: "Bank membeli tagihan supplier atas anchor melalui cessie dengan akta di bawah tangan. Menurut Pasal 613 KUH Perdata, kapan pengalihan tagihan itu berakibat terhadap anchor sebagai pihak yang berutang?",
+    options: ["Sejak akta cessie ditandatangani supplier dan bank.", "Setelah tagihan didaftarkan sebagai jaminan fidusia.", "Setelah akta cessie dibuat ulang di hadapan notaris.", "Setelah pengalihan diberitahukan kepada anchor, atau disetujui atau diakui secara tertulis oleh anchor."],
+    answer: 3, explanation: "Pasal 613 KUH Perdata: penyerahan piutang atas nama dibuat dengan akta otentik atau di bawah tangan, dan baru berakibat bagi debitur setelah diberitahukan kepadanya atau disetujui atau diakuinya secara tertulis." },
+  { module: 6, q: "Mana di antara skema berikut yang BUKAN SCF menurut kerangka kursus?",
+    options: ["Floorplan financing kepada dealer mobil tanpa perjanjian apa pun antara bank dan APM (anchor).", "Dealer financing dengan perjanjian bank–anchor yang memuat kewajiban stop-supply dan buy-back persediaan.", "Pembiayaan distributor yang dananya dibayarkan langsung ke anchor, dengan anchor berbagi data penjualan distributor kepada bank.", "Invoice discounting oleh supplier atas invoice yang sudah disetujui anchor dalam program bank."],
+    answer: 0, explanation: "Tanpa perjanjian dengan anchor, tidak ada ekosistem anchor-centric. Skema itu hanya pinjaman bilateral ke dealer." },
+  { module: 10, q: "Apa akar masalahnya, dan apa mitigasi yang paling tepat?", scenario: CA,
+    options: ["Risiko kredit anchor memburuk. Bank perlu menaikkan pricing dan menurunkan limit anchor.", "Ada indikasi invoice fiktif. Bank perlu mewajibkan pemeriksaan fisik barang sebelum setiap pencairan.", "Retur dan klaim yang dipotong anchor adalah risiko tersembunyi yang belum diatur. Perjanjian bank–anchor perlu memuat klausul bahwa invoice yang sudah disetujui wajib dibayar penuh ke bank, sedangkan retur atau klaim diselesaikan anchor langsung dengan supplier atau dipotong dari invoice berikutnya yang belum didanai.", "Ini risiko likuiditas bank. Tenor pembiayaan perlu diperpendek menjadi 30 hari."],
+    answer: 2, explanation: "Retur dan klaim adalah risiko tersembunyi bagi bank. Solusinya ada di klausul perjanjian bank–anchor, bukan di pricing atau tenor. Rating anchor tidak berubah, jadi pilihan a salah sasaran." },
+  { module: "6, 7", q: "Tindakan mana yang paling tepat bagi bank?", scenario: CB,
+    options: ["Menambah limit dealer agar stok terserap dan dealer tidak gagal bayar.", "Menurunkan pricing dealer agar beban bunganya berkurang.", "Menagih seluruh outstanding dealer kepada anchor, karena anchor otomatis menjadi obligor dalam seller-led.", "Memakai data anchor untuk memantau DOI dan aging dealer, mengaktifkan klausul stop-supply bagi dealer yang menunggak atau melewati batas DOI, dan meminta buy-back persediaan oleh anchor bila diperlukan."],
+    answer: 3, explanation: "Anchor dibayar di H0, sehingga kehilangan rem untuk mendorong stok, dan DOI dealer naik. Mitigasinya: data anchor, stop-supply, dan buy-back. Pilihan c salah karena anchor bukan obligor. Pilihan a justru menambah eksposur." },
+  { module: "5, 7", q: "Bagaimana perbandingan biaya pembiayaan supplier per invoice?", scenario: CC,
+    options: ["Supplier rugi sekitar Rp8,3 juta per invoice, karena term menjadi 30 hari lebih panjang.", "Supplier hemat sekitar Rp8,3 juta per invoice: biaya KMK Rp21,7 juta dibanding biaya diskonto Rp13,3 juta.", "Biayanya sama, karena tenor naik 50% sementara tingkat bunga turun sekitar 50%.", "Supplier hemat Rp21,7 juta per invoice, karena tidak lagi memakai KMK."],
+    answer: 1, explanation: "KMK: Rp1 miliar × 13% × 60/360 = Rp21.666.667. Diskonto: Rp1 miliar × 6% × 80/360 = Rp13.333.333. Selisihnya Rp8.333.333. Term yang lebih panjang tidak otomatis merugikan supplier." }
+  ];
+})();
 </script>
 <script>
 (function () {
@@ -543,16 +432,16 @@ window.QUESTIONS = [
       g.appendChild(b);
     });
   }
-  function fillCase(el, c) {
-    el.innerHTML = "";
-    var t = document.createElement("strong"); t.textContent = c.title;
-    el.appendChild(t); el.appendChild(document.createTextNode(c.text));
-  }
   function renderQ() {
     var i = S.idx, q = Q[i];
     $("qNo").textContent = "Soal " + (i + 1) + " dari " + Q.length;
     $("qText").textContent = q.q;
-    $("qCase").hidden = !q.case; if (q.case) fillCase($("qCase"), q.case);
+    var cs = $("qCase"); cs.innerHTML = "";
+    if (q.scenario) {
+      var ct = document.createElement("b"); ct.textContent = q.scenario.title;
+      var cp = document.createElement("p"); cp.textContent = q.scenario.text;
+      cs.appendChild(ct); cs.appendChild(cp); cs.hidden = false;
+    } else cs.hidden = true;
     var box = $("opts"); box.innerHTML = "";
     q.options.forEach(function (o, k) {
       var l = document.createElement("label");
@@ -614,9 +503,9 @@ window.QUESTIONS = [
     renderResult(); show("result"); submitRemote();
   }
   function level(s) {
-    if (s >= 8) return ["Pemahaman Akhir: Kuat", "Anda mampu menerapkan konsep SCF pada soal aplikasi dan studi kasus dengan baik."];
-    if (s >= 5) return ["Pemahaman Akhir: Cukup", "Sebagian besar konsep sudah dipahami. Pelajari kembali topik yang masih keliru pada pembahasan di bawah."];
-    return ["Pemahaman Akhir: Perlu Diperkuat", "Pelajari kembali modul yang tercantum pada pembahasan di bawah."];
+    if (s >= 8) return ["Hasil: Kuat", "Pemahaman Anda atas kerangka SCF sangat baik, termasuk penerapannya pada kasus nyata."];
+    if (s >= 5) return ["Hasil: Cukup", "Dasar-dasar SCF sudah dikuasai. Pelajari kembali topik yang masih keliru pada pembahasan di bawah."];
+    return ["Hasil: Perlu Penguatan", "Beberapa konsep inti masih perlu diperdalam. Tinjau pembahasan di bawah dan diskusikan dengan trainer."];
   }
   function renderResult() {
     var s = S.score != null ? S.score : score(), lv = level(s);
@@ -636,7 +525,6 @@ window.QUESTIONS = [
       var b = document.createElement("span"); b.className = "badge " + (a === null ? "skip" : ok ? "ok" : "no");
       b.textContent = a === null ? "Tidak dijawab" : ok ? "Benar" : "Kurang tepat";
       h.appendChild(t); h.appendChild(b); card.appendChild(h);
-      if (q.case) { var cs = document.createElement("div"); cs.className = "case"; fillCase(cs, q.case); card.appendChild(cs); }
       var ul = document.createElement("ul");
       q.options.forEach(function (o, k) {
         var li = document.createElement("li");
@@ -656,15 +544,12 @@ window.QUESTIONS = [
   }
 
   $("printBtn").onclick = function () { window.print(); };
-  $("againBtn").onclick = function () {
-    if (!confirm("Mulai sesi peserta baru? Data sesi ini akan dihapus dari perangkat.")) return;
-    clear(); location.reload();
-  };
+  $("againBtn").onclick = function () { clear(); location.reload(); };
   function csvCell(v) { v = String(v == null ? "" : v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; }
   $("csvBtn").onclick = function () {
     var head = ["Nama", "Divisi", "Tanggal", "Skor", "Dari"].concat(Q.map(function (_, i) { return "S" + (i + 1); }));
     var row = [S.name, S.division, S.date, S.score, Q.length].concat(S.answers.map(function (a) { return a === null ? "-" : LET[a]; }));
-    var csv = "﻿" + head.map(csvCell).join(",") + "\r\n" + row.map(csvCell).join(",");
+    var csv = "\uFEFF" + head.map(csvCell).join(",") + "\r\n" + row.map(csvCell).join(",");
     var a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
     a.download = "posttest-scf-" + S.name.replace(/[^\w]+/g, "_") + ".csv";
@@ -673,8 +558,8 @@ window.QUESTIONS = [
 
   function submitRemote() {
     if (!C.SUBMIT_URL) return;
-    var p = { test: "post-test", name: S.name, division: S.division, date: S.date, score: S.score, total: Q.length,
-              answers: S.answers.map(function (a) { return a === null ? "-" : LET[a]; }).join(""), autoSubmitted: !!S.auto };
+    var p = { name: S.name, division: S.division, date: S.date, score: S.score, total: Q.length,
+              answers: S.answers.map(function (a) { return a === null ? "-" : LET[a]; }).join(""), autoSubmitted: !!S.auto, test: "post-test" };
     var n = $("sentNote"); n.hidden = false; n.textContent = "Mengirim hasil ke trainer…";
     fetch(C.SUBMIT_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(p) })
       .then(function () { n.textContent = "Hasil Anda telah dikirim ke trainer."; })
@@ -692,5 +577,6 @@ window.QUESTIONS = [
   });
 })();
 </script>
+
 </body>
 </html>
